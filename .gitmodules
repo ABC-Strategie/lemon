@@ -40,7 +40,7 @@
 [submodule "ABC-Strategie-GitHub/abc_presenze"]
       path = ABC-Strategie-GitHub/abc_presenze
       url = git@github.com:ABC-Strategie-GitHub/abc_presenze.git
-      branch = 19.0
+      branch = 19.0-anviz-convivenza-databit
 
 [submodule "ABC-Strategie/OM_sistemi_job_export"]
       path = ABC-Strategie/OM_sistemi_job_export
